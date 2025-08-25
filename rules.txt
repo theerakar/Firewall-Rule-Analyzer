@@ -1,0 +1,9 @@
+access-list 101 permit tcp any any eq 80 log
+access-list 101 permit tcp host 10.1.1.1 any eq 22
+access-list 101 permit tcp any any
+access-list 101 permit tcp host 192.168.1.5 any eq 23
+access-list 101 deny tcp any any eq 443
+access-list 101 deny ip any any log
+access-list 101 permit tcp host 192.168.1.5 host 10.1.1.1 eq 22
+access-list 101 permit ip any any
+access-list 101 deny tcp host 192.168.1.5 any eq 80
